@@ -1,11 +1,11 @@
-import { memo, useEffect, useState } from "react";
+import { memo, useEffect, useState, type ReactElement } from "react";
 import { Section } from "./primitives/Section";
 
 interface Node {
   id: string;
   title: string;
   sub: string;
-  icon: JSX.Element;
+  icon: ReactElement;
 }
 
 const NODES: Node[] = [
