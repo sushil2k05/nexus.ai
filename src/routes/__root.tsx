@@ -77,14 +77,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "Nexus.ai" },
+      { name: "description", content: "Quantum Flow is an AI-powered data automation platform landing page." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "Nexus.ai" },
+      { property: "og:description", content: "Quantum Flow is an AI-powered data automation platform landing page." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Nexus.ai" },
+      { name: "twitter:description", content: "Quantum Flow is an AI-powered data automation platform landing page." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/0810191c-c662-4f28-b28b-91b57c835d13/id-preview-b6599050--a3c0f716-c658-4baa-8434-ae2c7e852f33.lovable.app-1782469567673.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/0810191c-c662-4f28-b28b-91b57c835d13/id-preview-b6599050--a3c0f716-c658-4baa-8434-ae2c7e852f33.lovable.app-1782469567673.png" },
     ],
     links: [
       {
